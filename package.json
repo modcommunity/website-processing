@@ -22,7 +22,6 @@
     "umami:check": "node scripts/umami-check.mjs"
   },
   "dependencies": {
-    "@astrojs/node": "^11.1.4",
     "@astrojs/react": "^6.0.4",
     "@astrojs/sitemap": "^3.7.4",
     "@fontsource-variable/dm-sans": "^5.3.0",
@@ -31,7 +30,7 @@
     "@tailwindcss/vite": "^4.1.11",
     "@types/react": "^19.1.8",
     "@types/react-dom": "^19.1.6",
-    "astro": "^7.2.4",
+    "astro": "^7.4.13",
     "lucide-react": "^0.542.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
@@ -47,5 +46,9 @@
     "@types/three": "^0.185.4",
     "typescript": "^6.0.3",
     "vitest": "^4.1.11"
+  },
+  "//overrides": "@astrojs/compiler-rs 0.5.3 ships a native binding built for AVX2 and dies with 'Illegal instruction' on the dev and build hosts, which lack it. 0.5.2 is the last build that runs there. Lift the pin once a later release runs on a non-AVX2 x86-64 CPU (import it in node to check).",
+  "overrides": {
+    "@astrojs/compiler-rs": "0.5.2"
   }
 }
