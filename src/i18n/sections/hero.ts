@@ -21,7 +21,7 @@ export const hero: SectionCatalog = {
             'Singleplayer mod, multiplayer server or your first script: you get the same site and the same <span class="special">tools</span>. No gatekeeping, no paying to be seen, and a place to ask questions.',
         card3Title: 'Open Source',
         card3Html:
-            `Our <a href="https://github.com/modcommunity" target="_blank" class="${A}">GitHub organization</a> has the platform and the tools around it. Read the code, <span class="special">report issues</span> or send a fix.`,
+            `Our <a href="https://github.com/modcommunity" target="_blank" rel="noopener" class="${A}">GitHub organization</a> has the platform and the tools around it. Read the code, <span class="special">report issues</span> or send a fix.`,
         ghButton: 'GitHub Org',
         sourceButton: 'Source',
         title: 'A Modding & Game Dev Community',
@@ -48,7 +48,7 @@ export const hero: SectionCatalog = {
             'Un mod para un jugador, un servidor multijugador o tu primer script: tienes el mismo sitio y las mismas <span class="special">herramientas</span>. Sin elitismo, sin pagar por ser visto y con un lugar donde hacer preguntas.',
         card3Title: 'Código Abierto',
         card3Html:
-            `Nuestra <a href="https://github.com/modcommunity" target="_blank" class="${A}">organización de GitHub</a> contiene la plataforma y las herramientas que la rodean. Lee el código, <span class="special">informa de errores</span> o envía una corrección.`,
+            `Nuestra <a href="https://github.com/modcommunity" target="_blank" rel="noopener" class="${A}">organización de GitHub</a> contiene la plataforma y las herramientas que la rodean. Lee el código, <span class="special">informa de errores</span> o envía una corrección.`,
         ghButton: 'GitHub Org',
         sourceButton: 'Código fuente',
         title: 'Una Comunidad de Modding y Desarrollo de Juegos',
@@ -75,7 +75,7 @@ export const hero: SectionCatalog = {
             `Un mod solo, un serveur multijoueur ou votre premier script : vous avez le même site et les mêmes <span class="special">outils</span>. Pas d'élitisme, pas de paiement pour être vu, et un endroit pour poser vos questions.`,
         card3Title: 'Open Source',
         card3Html:
-            `Notre <a href="https://github.com/modcommunity" target="_blank" class="${A}">organisation GitHub</a> héberge la plateforme et les outils qui l'entourent. Lisez le code, <span class="special">signalez des problèmes</span> ou proposez un correctif.`,
+            `Notre <a href="https://github.com/modcommunity" target="_blank" rel="noopener" class="${A}">organisation GitHub</a> héberge la plateforme et les outils qui l'entourent. Lisez le code, <span class="special">signalez des problèmes</span> ou proposez un correctif.`,
         ghButton: 'Org GitHub',
         sourceButton: 'Source',
         title: 'Une Communauté de Modding et de Développement de Jeux',
@@ -102,7 +102,7 @@ export const hero: SectionCatalog = {
             'Singleplayer-Mod, Multiplayer-Server oder dein erstes Skript: Du bekommst dieselbe Seite und dieselben <span class="special">Werkzeuge</span>. Kein Gatekeeping, kein Bezahlen für Sichtbarkeit und ein Ort für deine Fragen.',
         card3Title: 'Open Source',
         card3Html:
-            `Unsere <a href="https://github.com/modcommunity" target="_blank" class="${A}">GitHub-Organisation</a> enthält die Plattform und die Werkzeuge drumherum. Lies den Code, <span class="special">melde Probleme</span> oder schick einen Fix.`,
+            `Unsere <a href="https://github.com/modcommunity" target="_blank" rel="noopener" class="${A}">GitHub-Organisation</a> enthält die Plattform und die Werkzeuge drumherum. Lies den Code, <span class="special">melde Probleme</span> oder schick einen Fix.`,
         ghButton: 'GitHub-Org',
         sourceButton: 'Quellcode',
         title: 'Eine Modding- & Spieleentwicklungs-Community',
@@ -129,7 +129,7 @@ export const hero: SectionCatalog = {
             'Мод для одиночной игры, мультиплеерный сервер или ваш первый скрипт: сайт и <span class="special">инструменты</span> у всех одни и те же. Без снобизма, без платы за видимость, и есть где задать вопрос.',
         card3Title: 'Открытый Исходный Код',
         card3Html:
-            `В нашей <a href="https://github.com/modcommunity" target="_blank" class="${A}">организации на GitHub</a> лежит платформа и инструменты вокруг неё. Читайте код, <span class="special">сообщайте о проблемах</span> или присылайте исправления.`,
+            `В нашей <a href="https://github.com/modcommunity" target="_blank" rel="noopener" class="${A}">организации на GitHub</a> лежит платформа и инструменты вокруг неё. Читайте код, <span class="special">сообщайте о проблемах</span> или присылайте исправления.`,
         ghButton: 'GitHub Org',
         sourceButton: 'Исходный код',
         title: 'Сообщество Моддинга и Разработки Игр',
@@ -156,7 +156,7 @@ export const hero: SectionCatalog = {
             'Singleplayer-mod, multiplayerserver of je eerste script: je krijgt dezelfde site en dezelfde <span class="special">tools</span>. Geen gatekeeping, niet betalen om gezien te worden en een plek om vragen te stellen.',
         card3Title: 'Open Source',
         card3Html:
-            `Onze <a href="https://github.com/modcommunity" target="_blank" class="${A}">GitHub-organisatie</a> bevat het platform en de tools eromheen. Lees de code, <span class="special">meld problemen</span> of stuur een fix.`,
+            `Onze <a href="https://github.com/modcommunity" target="_blank" rel="noopener" class="${A}">GitHub-organisatie</a> bevat het platform en de tools eromheen. Lees de code, <span class="special">meld problemen</span> of stuur een fix.`,
         ghButton: 'GitHub-org',
         sourceButton: 'Broncode',
         title: 'Een Modding- & Game Dev-community',
@@ -183,7 +183,7 @@ export const hero: SectionCatalog = {
             'シングルプレイのMOD、マルチプレイのサーバー、初めてのスクリプト。どれでも同じサイトと同じ<span class="special">ツール</span>を使えます。排他的な空気も、掲載のための課金もなく、質問しやすい場所です。',
         card3Title: 'オープンソース',
         card3Html:
-            `GitHubの<a href="https://github.com/modcommunity" target="_blank" class="${A}">組織アカウント</a>に、プラットフォーム本体と周辺ツールを置いています。コードを読み、<span class="special">問題を報告</span>し、修正を送ることもできます。`,
+            `GitHubの<a href="https://github.com/modcommunity" target="_blank" rel="noopener" class="${A}">組織アカウント</a>に、プラットフォーム本体と周辺ツールを置いています。コードを読み、<span class="special">問題を報告</span>し、修正を送ることもできます。`,
         ghButton: 'GitHub 組織',
         sourceButton: 'ソース',
         title: 'モッディング＆ゲーム開発のコミュニティ',
@@ -210,7 +210,7 @@ export const hero: SectionCatalog = {
             '单机模组、多人服务器或你的第一个脚本：大家用的是同一个网站和同样的<span class="special">工具</span>。没有门槛，不用付费才能被看到，有问题也有地方问。',
         card3Title: '开源',
         card3Html:
-            `我们的 <a href="https://github.com/modcommunity" target="_blank" class="${A}">GitHub 组织</a> 里有平台本身和周边工具。你可以读代码、<span class="special">报告问题</span>，也可以提交修复。`,
+            `我们的 <a href="https://github.com/modcommunity" target="_blank" rel="noopener" class="${A}">GitHub 组织</a> 里有平台本身和周边工具。你可以读代码、<span class="special">报告问题</span>，也可以提交修复。`,
         ghButton: 'GitHub 组织',
         sourceButton: '源代码',
         title: '一个模组制作与游戏开发社区',
@@ -237,7 +237,7 @@ export const hero: SectionCatalog = {
             'Um mod single-player, um servidor multijogador ou o seu primeiro script: tem o mesmo site e as mesmas <span class="special">ferramentas</span>. Sem elitismo, sem pagar para ser visto e com um lugar para fazer perguntas.',
         card3Title: 'Código Aberto',
         card3Html:
-            `A nossa <a href="https://github.com/modcommunity" target="_blank" class="${A}">organização no GitHub</a> tem a plataforma e as ferramentas à volta dela. Leia o código, <span class="special">reporte problemas</span> ou envie uma correção.`,
+            `A nossa <a href="https://github.com/modcommunity" target="_blank" rel="noopener" class="${A}">organização no GitHub</a> tem a plataforma e as ferramentas à volta dela. Leia o código, <span class="special">reporte problemas</span> ou envie uma correção.`,
         ghButton: 'GitHub Org',
         sourceButton: 'Código-fonte',
         title: 'Uma Comunidade de Modding e Desenvolvimento de Jogos',

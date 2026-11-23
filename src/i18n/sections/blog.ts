@@ -9,7 +9,7 @@ export const blog: SectionCatalog = {
         eyebrow: 'Blog',
         titleHtml: 'From The <span class="special">Blog</span>',
         introHtml:
-            `Guides for <span class="special">modding</span> and running servers, for games like <a href="https://moddingcommunity.com/blog/tag/minecraft" target="_blank" class="${A}">Minecraft</a>, <a href="https://moddingcommunity.com/blog/tag/gta" target="_blank" class="${A}">Grand Theft Auto</a>, <a href="https://moddingcommunity.com/blog/tag/l4d2" target="_blank" class="${A}">Left 4 Dead 2</a> and more.`,
+            `Guides for <span class="special">modding</span> and running servers, for games like <a href="https://moddingcommunity.com/blog/tag/minecraft" target="_blank" rel="noopener" class="${A}">Minecraft</a>, <a href="https://moddingcommunity.com/blog/tag/gta" target="_blank" rel="noopener" class="${A}">Grand Theft Auto</a>, <a href="https://moddingcommunity.com/blog/tag/l4d2" target="_blank" rel="noopener" class="${A}">Left 4 Dead 2</a> and more.`,
         moddingGuidesHtml:
             'Some of our modding <span class="special">how-to</span> guides',
         serverGuidesHtml:
@@ -21,7 +21,7 @@ export const blog: SectionCatalog = {
         eyebrow: 'Blog',
         titleHtml: 'Desde El <span class="special">Blog</span>',
         introHtml:
-            `Guías de <span class="special">modding</span> y de cómo llevar servidores, para juegos como <a href="https://moddingcommunity.com/blog/tag/minecraft" target="_blank" class="${A}">Minecraft</a>, <a href="https://moddingcommunity.com/blog/tag/gta" target="_blank" class="${A}">Grand Theft Auto</a>, <a href="https://moddingcommunity.com/blog/tag/l4d2" target="_blank" class="${A}">Left 4 Dead 2</a> y más.`,
+            `Guías de <span class="special">modding</span> y de cómo llevar servidores, para juegos como <a href="https://moddingcommunity.com/blog/tag/minecraft" target="_blank" rel="noopener" class="${A}">Minecraft</a>, <a href="https://moddingcommunity.com/blog/tag/gta" target="_blank" rel="noopener" class="${A}">Grand Theft Auto</a>, <a href="https://moddingcommunity.com/blog/tag/l4d2" target="_blank" rel="noopener" class="${A}">Left 4 Dead 2</a> y más.`,
         moddingGuidesHtml:
             'Algunas de nuestras guías de modding <span class="special">paso a paso</span>',
         serverGuidesHtml:
@@ -33,7 +33,7 @@ export const blog: SectionCatalog = {
         eyebrow: 'Blog',
         titleHtml: 'Depuis Le <span class="special">Blog</span>',
         introHtml:
-            `Des guides de <span class="special">modding</span> et d'administration de serveurs, pour des jeux comme <a href="https://moddingcommunity.com/blog/tag/minecraft" target="_blank" class="${A}">Minecraft</a>, <a href="https://moddingcommunity.com/blog/tag/gta" target="_blank" class="${A}">Grand Theft Auto</a>, <a href="https://moddingcommunity.com/blog/tag/l4d2" target="_blank" class="${A}">Left 4 Dead 2</a> et d'autres.`,
+            `Des guides de <span class="special">modding</span> et d'administration de serveurs, pour des jeux comme <a href="https://moddingcommunity.com/blog/tag/minecraft" target="_blank" rel="noopener" class="${A}">Minecraft</a>, <a href="https://moddingcommunity.com/blog/tag/gta" target="_blank" rel="noopener" class="${A}">Grand Theft Auto</a>, <a href="https://moddingcommunity.com/blog/tag/l4d2" target="_blank" rel="noopener" class="${A}">Left 4 Dead 2</a> et d'autres.`,
         moddingGuidesHtml:
             'Quelques-uns de nos guides de modding <span class="special">pas à pas</span>',
         serverGuidesHtml:
@@ -45,7 +45,7 @@ export const blog: SectionCatalog = {
         eyebrow: 'Blog',
         titleHtml: 'Aus Dem <span class="special">Blog</span>',
         introHtml:
-            `Anleitungen zum <span class="special">Modden</span> und zum Betrieb von Servern, für Spiele wie <a href="https://moddingcommunity.com/blog/tag/minecraft" target="_blank" class="${A}">Minecraft</a>, <a href="https://moddingcommunity.com/blog/tag/gta" target="_blank" class="${A}">Grand Theft Auto</a>, <a href="https://moddingcommunity.com/blog/tag/l4d2" target="_blank" class="${A}">Left 4 Dead 2</a> und mehr.`,
+            `Anleitungen zum <span class="special">Modden</span> und zum Betrieb von Servern, für Spiele wie <a href="https://moddingcommunity.com/blog/tag/minecraft" target="_blank" rel="noopener" class="${A}">Minecraft</a>, <a href="https://moddingcommunity.com/blog/tag/gta" target="_blank" rel="noopener" class="${A}">Grand Theft Auto</a>, <a href="https://moddingcommunity.com/blog/tag/l4d2" target="_blank" rel="noopener" class="${A}">Left 4 Dead 2</a> und mehr.`,
         moddingGuidesHtml:
             'Einige unserer <span class="special">Modding-Anleitungen</span>',
         serverGuidesHtml:
@@ -57,7 +57,7 @@ export const blog: SectionCatalog = {
         eyebrow: 'Блог',
         titleHtml: 'Из <span class="special">Блога</span>',
         introHtml:
-            `Руководства по <span class="special">моддингу</span> и запуску серверов для таких игр, как <a href="https://moddingcommunity.com/blog/tag/minecraft" target="_blank" class="${A}">Minecraft</a>, <a href="https://moddingcommunity.com/blog/tag/gta" target="_blank" class="${A}">Grand Theft Auto</a>, <a href="https://moddingcommunity.com/blog/tag/l4d2" target="_blank" class="${A}">Left 4 Dead 2</a> и других.`,
+            `Руководства по <span class="special">моддингу</span> и запуску серверов для таких игр, как <a href="https://moddingcommunity.com/blog/tag/minecraft" target="_blank" rel="noopener" class="${A}">Minecraft</a>, <a href="https://moddingcommunity.com/blog/tag/gta" target="_blank" rel="noopener" class="${A}">Grand Theft Auto</a>, <a href="https://moddingcommunity.com/blog/tag/l4d2" target="_blank" rel="noopener" class="${A}">Left 4 Dead 2</a> и других.`,
         moddingGuidesHtml:
             'Некоторые из наших <span class="special">практических</span> руководств по моддингу',
         serverGuidesHtml:
@@ -69,7 +69,7 @@ export const blog: SectionCatalog = {
         eyebrow: 'Blog',
         titleHtml: 'Van De <span class="special">Blog</span>',
         introHtml:
-            `Gidsen voor <span class="special">modding</span> en het draaien van servers, voor games als <a href="https://moddingcommunity.com/blog/tag/minecraft" target="_blank" class="${A}">Minecraft</a>, <a href="https://moddingcommunity.com/blog/tag/gta" target="_blank" class="${A}">Grand Theft Auto</a>, <a href="https://moddingcommunity.com/blog/tag/l4d2" target="_blank" class="${A}">Left 4 Dead 2</a> en meer.`,
+            `Gidsen voor <span class="special">modding</span> en het draaien van servers, voor games als <a href="https://moddingcommunity.com/blog/tag/minecraft" target="_blank" rel="noopener" class="${A}">Minecraft</a>, <a href="https://moddingcommunity.com/blog/tag/gta" target="_blank" rel="noopener" class="${A}">Grand Theft Auto</a>, <a href="https://moddingcommunity.com/blog/tag/l4d2" target="_blank" rel="noopener" class="${A}">Left 4 Dead 2</a> en meer.`,
         moddingGuidesHtml:
             'Een paar van onze <span class="special">how-to</span>gidsen voor modding',
         serverGuidesHtml:
@@ -81,7 +81,7 @@ export const blog: SectionCatalog = {
         eyebrow: 'ブログ',
         titleHtml: '<span class="special">ブログ</span>より',
         introHtml:
-            `<span class="special">MOD制作</span>とサーバー運営のガイドを、<a href="https://moddingcommunity.com/blog/tag/minecraft" target="_blank" class="${A}">Minecraft</a>、<a href="https://moddingcommunity.com/blog/tag/gta" target="_blank" class="${A}">Grand Theft Auto</a>、<a href="https://moddingcommunity.com/blog/tag/l4d2" target="_blank" class="${A}">Left 4 Dead 2</a>などのゲーム向けに載せています。`,
+            `<span class="special">MOD制作</span>とサーバー運営のガイドを、<a href="https://moddingcommunity.com/blog/tag/minecraft" target="_blank" rel="noopener" class="${A}">Minecraft</a>、<a href="https://moddingcommunity.com/blog/tag/gta" target="_blank" rel="noopener" class="${A}">Grand Theft Auto</a>、<a href="https://moddingcommunity.com/blog/tag/l4d2" target="_blank" rel="noopener" class="${A}">Left 4 Dead 2</a>などのゲーム向けに載せています。`,
         moddingGuidesHtml:
             'MOD制作の<span class="special">ハウツー</span>ガイドから',
         serverGuidesHtml:
@@ -93,7 +93,7 @@ export const blog: SectionCatalog = {
         eyebrow: '博客',
         titleHtml: '来自<span class="special">博客</span>',
         introHtml:
-            `面向 <a href="https://moddingcommunity.com/blog/tag/minecraft" target="_blank" class="${A}">Minecraft</a>、<a href="https://moddingcommunity.com/blog/tag/gta" target="_blank" class="${A}">Grand Theft Auto</a>、<a href="https://moddingcommunity.com/blog/tag/l4d2" target="_blank" class="${A}">Left 4 Dead 2</a> 等游戏的<span class="special">模组</span>与服务器搭建指南。`,
+            `面向 <a href="https://moddingcommunity.com/blog/tag/minecraft" target="_blank" rel="noopener" class="${A}">Minecraft</a>、<a href="https://moddingcommunity.com/blog/tag/gta" target="_blank" rel="noopener" class="${A}">Grand Theft Auto</a>、<a href="https://moddingcommunity.com/blog/tag/l4d2" target="_blank" rel="noopener" class="${A}">Left 4 Dead 2</a> 等游戏的<span class="special">模组</span>与服务器搭建指南。`,
         moddingGuidesHtml:
             '部分模组<span class="special">教程</span>',
         serverGuidesHtml:
@@ -105,7 +105,7 @@ export const blog: SectionCatalog = {
         eyebrow: 'Blog',
         titleHtml: 'Do <span class="special">Blogue</span>',
         introHtml:
-            `Guias de <span class="special">modding</span> e de gestão de servidores, para jogos como <a href="https://moddingcommunity.com/blog/tag/minecraft" target="_blank" class="${A}">Minecraft</a>, <a href="https://moddingcommunity.com/blog/tag/gta" target="_blank" class="${A}">Grand Theft Auto</a>, <a href="https://moddingcommunity.com/blog/tag/l4d2" target="_blank" class="${A}">Left 4 Dead 2</a> e outros.`,
+            `Guias de <span class="special">modding</span> e de gestão de servidores, para jogos como <a href="https://moddingcommunity.com/blog/tag/minecraft" target="_blank" rel="noopener" class="${A}">Minecraft</a>, <a href="https://moddingcommunity.com/blog/tag/gta" target="_blank" rel="noopener" class="${A}">Grand Theft Auto</a>, <a href="https://moddingcommunity.com/blog/tag/l4d2" target="_blank" rel="noopener" class="${A}">Left 4 Dead 2</a> e outros.`,
         moddingGuidesHtml:
             'Alguns dos nossos guias de modding <span class="special">passo a passo</span>',
         serverGuidesHtml:

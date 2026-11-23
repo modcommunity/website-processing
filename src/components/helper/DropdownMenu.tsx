@@ -63,7 +63,7 @@ export function DropdownMenu(props : {
         >
             <div className="flex gap-1 items-center duration-150 cursor-pointer">
                 {href ? (
-                    <a href={href} target={hrefNewTab ? "_blank" : undefined}>{title}</a>
+                    <a href={href} target={hrefNewTab ? "_blank" : undefined} rel={hrefNewTab ? "noopener" : undefined}>{title}</a>
                 ) : (
                     <span>{title}</span>
                 )}

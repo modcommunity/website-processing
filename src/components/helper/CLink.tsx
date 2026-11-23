@@ -3,7 +3,11 @@
 import type { AnchorHTMLAttributes } from "react";
 
 export default function CLink (props : AnchorHTMLAttributes<HTMLAnchorElement>) {
-    const { children, className, ...rest } = props
+    const { children, className, rel, ...rest } = props
+
+    // A new tab must not get a handle on this page. Browsers imply this for
+    // `_blank` today, older ones do not, and stating it costs nothing.
+    const safeRel = rel ?? (rest.target === "_blank" ? "noopener" : undefined)
 
     // break-words, because link text is the one place an unbreakable token is
     // routine: a bare email address or URL used as its own label. The ToS and
@@ -20,6 +24,7 @@ export default function CLink (props : AnchorHTMLAttributes<HTMLAnchorElement>) 
     return (
         <a
             className={`special hover:!text-special-1-light hover:duration-300 break-words ${className ?? ""}`}
+            rel={safeRel}
             {...rest}
         >
             {children}
