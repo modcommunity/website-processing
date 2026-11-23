@@ -92,7 +92,6 @@ export const UMAMI_EVENTS = [
 
     /* Controls that change what is shown or copy something; no navigation. */
     'command_copy',
-    'tour_tab',
     'terminal_scenario',
     'roadmap_view',
 
@@ -114,7 +113,6 @@ export const UMAMI_EVENTS = [
      * do, and every one of those is a link this site cannot otherwise see —
      * a repository, a download, a docs page.
      */
-    'app_page_cta',
     'cli_page_cta',
 
     /*

@@ -31,9 +31,8 @@ Placeholders live in `.env.example`. Both are inlined at build time.
 | `cta_discord`, `cta_github` | place / repo | Discord and GitHub links |
 | `hero_surface` | href | hero surface index |
 | `app_link` | href (no query) | links from shared header, drawer, footer |
-| `app_page_cta`, `cli_page_cta` | to, place | product page CTAs and download links |
+| `cli_page_cta` | to, place | CLI page CTAs and download links |
 | `command_copy` | none | copy button on a shell command |
-| `tour_tab` | tab | app tour tabs |
 | `terminal_scenario` | scenario | API terminal scenario buttons |
 | `roadmap_view` | view | roadmap columns/list switch |
 | `blog_arrow`, `blog_article` | dir / slot | blog carousel |

@@ -8,7 +8,7 @@ The Astro + React static site for The Modding Community's public pages: the home
 | --- | --- |
 | `src/pages/*/index.astro`, `src/pages/[lang]/…` | Routes, one pair per page so the language picker never 404s |
 | `src/layouts/Layout.astro` | The single layout: `<html class="dark">`, fonts, `<main class="@container … overflow-x-clip">` |
-| `src/components/*.astro` | Page shells; `landing/`, `platform/` (the hero's GameSpice panel), `tmcApp/` (only `CopyCommand`, `mock/motion` and the `DownloadButton.tsx` release helper remain, kept until website-gs has its own), `apiTool/` hold their sections; `helper/HeroBackdrop.astro` the three hero backdrops |
+| `src/components/*.astro` | Page shells; `landing/`, `platform/` (the hero's GameSpice panel), `tmcApp/` (only `CopyCommand` and `mock/motion` remain; the release helper now lives in website-gs as `src/lib/app-release.ts`), `apiTool/` hold their sections; `helper/HeroBackdrop.astro` the three hero backdrops |
 | `src/components/SiteHeader.tsx`, `SiteFooter.tsx` | Thin wrappers around the shared `Header`/`Footer` |
 | `src/styles/Global.css` | Tailwind, the shared `theme.css`, the `@source` line, the old-token alias block |
 | `src/lib/site.ts` | Every origin (`SITE_URL`, `CITY_URL`, `DOCS_URL`, `GAMESPICE_URL`) |
