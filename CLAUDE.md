@@ -42,6 +42,7 @@ The Astro + React static site for The Modding Community's public pages: the home
 - The blog shelf treats every API field as optional and its daily pick must stay deterministic. ([content](docs/content.md#the-blog-shelf-reads-from-website-city))
 - Product pages describe only what is built: the app is the GameSpice App and its page is gamespice.net/app (links go through `gamespiceAppUrl()` in `src/lib/site.ts`; never name it "TMC app" in copy), `/tmc-cli` installs from a clone and is not on PyPI, untested things are called untested, and every claim is checked against `../tmc-app` or `../tmc-cli`. ([content](docs/content.md#the-product-page-tmc-cli))
 - Add a translation key to `en` first, then fill all eight others; names, commands, flags and exit codes are never translated. ([content](docs/content.md#translation))
+- Ads are default OFF and every placement sits below the first screen, away from forms and download CTAs; privacy-policy and tool pages are denied. ([ads](docs/ads.md))
 - Hero backdrops are image-free and theme-aware (a dark palette and a pale tinted one, copy flips via `data-hero` in `Global.css`), no layout animates, nothing in a hero draws a grid, and motion is an optional layer over a complete backdrop. Keep them in step with website-city's `hero_backdrops.tsx`. ([heroes](docs/heroes.md))
 - Reuse `@modcommunity/shared` for anything generic; build a local component only when it is specific to these pages. `.astro` for structure, `.tsx` for interactive islands.
 - Third-party source cloned to be read lives in `/extra/external/` (see its README): look there before designing something from scratch; never a dependency.
@@ -55,5 +56,6 @@ The Astro + React static site for The Modding Community's public pages: the home
 | [docs/dependencies.md](docs/dependencies.md) | Switching `@modcommunity/shared` between local and registry, touching `three`, bumping a pinned package |
 | [docs/layout.md](docs/layout.md) | Any responsive layout change, or touching the overflow audit |
 | [docs/content.md](docs/content.md) | Origins and env vars, the blog shelf, the GameSpice sections and product pages, translation keys |
+| [docs/ads.md](docs/ads.md) | AdSense: default-off wiring, slot placements, env vars, what is left |
 | [docs/heroes.md](docs/heroes.md) | Changing a hero or adding motion |
 | [docs/history.md](docs/history.md) | Wondering why a rule exists: the dead audit, the two grids, the typing headline |

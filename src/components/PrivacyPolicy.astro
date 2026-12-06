@@ -26,6 +26,13 @@ import LegalPage from "./legal/LegalPage.astro"
 import LegalSection from "./legal/LegalSection.astro"
 import LegalBlock from "./legal/LegalBlock.astro"
 import LegalCallout from "./legal/LegalCallout.astro"
+import { SITE_ADS } from "../lib/ads"
+import { getT } from "../i18n/t"
+
+// With ads off (PUBLIC_ADSENSE_CLIENT unset) the policy keeps saying there is no
+// advertising; with ads on it must say the opposite, in the visitor's language.
+const adsOn = SITE_ADS !== null
+const tAds = getT(Astro.currentLocale)
 
 const lastUpdated = "September 10, 2026"
 ---
@@ -68,11 +75,11 @@ const lastUpdated = "September 10, 2026"
     <LegalSection title="Global Analytics" icon={ChartColumn}>
         <p>We <Special>track every visit</Special> to our website using <CLink href="https://umami.is/" target="_blank">Umami</CLink> and <CLink href="https://plausible.io/" target="_blank">Plausible</CLink>. We also track <span class="italic">events</span> such as <Special>clicks</Special> on buttons and links, <Special>scroll events</Special>, and general activity (e.g. page views, browser view and sorting changes, and search usage). <Special>ALL</Special> of this data is <Special>anonymous</Special> and not personally stored.</p>
         <p>We want to note that our analytics services do process your <Special>IP address</Special> to provide us with data on what country and city the IP address is <Special>geo-located</Special> to. This is <Special>not your direct address</Special>, but typically the <span class="italic">nearest</span> <Special>city</Special> or <Special>town</Special> depending on your <Special>ISP</Special> (Internet Service Provider). As stated above, this information is kept <Special>anonymous</Special> and we do <Special>not store</Special> your IP address.</p>
-        <p>Neither service uses <Special>cross-site tracking</Special>, advertising identifiers, or sells your data. We do not run advertising networks on any of our services.</p>
+        <p>Neither service uses <Special>cross-site tracking</Special>, advertising identifiers, or sells your data.{!adsOn && " We do not run advertising networks on any of our services."}</p>
     </LegalSection>
 
     <LegalSection title="Cookies & Local Storage" icon={Cookie}>
-        <p>We use a small number of cookies and browser storage keys. None of them are used for advertising. The following may be set:</p>
+        <p>We use a small number of cookies and browser storage keys. {adsOn ? "Apart from the advertising cookies described under Advertising & Consent, none of them are used for advertising." : "None of them are used for advertising."} The following may be set:</p>
         <ul>
             <li><Special>tmc_settings</Special> - Your browsing preferences (layout, sorting, filters and server browser options). Stored as <Special>JSON</Special>; described in detail further below.</li>
             <li><Special>sid</Special> - A random, <span class="italic">httpOnly</span> session identifier used to count a page view or a file download <Special>once</Special> per visitor rather than once per refresh. It is not tied to your identity and carries no personal data.</li>
@@ -82,9 +89,18 @@ const lastUpdated = "September 10, 2026"
             <li><Special>MFA ticket</Special> - A short-lived, <span class="italic">httpOnly</span> cookie issued between your first and second authentication factor when two-factor authentication is enabled. It expires as soon as the challenge is completed.</li>
         </ul>
         <p>In <Special>local storage</Special>, we may also keep unsaved form drafts (so a long mod or article description survives an accidental tab close) and small interface preferences such as whether the sidebar is collapsed. Both stay <Special>on your device</Special> and are never transmitted to us.</p>
-        <p>Every cookie listed above is <Special>strictly necessary</Special> or set because you chose a preference. None of them are advertising or cross-site tracking cookies, which is why you are not asked to accept a consent banner: there is nothing to consent to. Blocking them in your browser is always allowed, though the session cookie is what keeps you signed in.</p>
-        <p>Because we run no cross-site tracking and sell nothing, a <Special>Do Not Track</Special> or <Special>Global Privacy Control</Special> signal from your browser has nothing to switch off here. We honour them by default, in the sense that we never did the thing they ask us to stop doing.</p>
+        {adsOn ? <p>Every cookie listed above is <Special>strictly necessary</Special> or set because you chose a preference. Advertising cookies are separate: they are only set by Google after you accept them in the consent banner.</p> : <p>Every cookie listed above is <Special>strictly necessary</Special> or set because you chose a preference. None of them are advertising or cross-site tracking cookies, which is why you are not asked to accept a consent banner: there is nothing to consent to. Blocking them in your browser is always allowed, though the session cookie is what keeps you signed in.</p>}
+        {!adsOn && <p>Because we run no cross-site tracking and sell nothing, a <Special>Do Not Track</Special> or <Special>Global Privacy Control</Special> signal from your browser has nothing to switch off here. We honour them by default, in the sense that we never did the thing they ask us to stop doing.</p>}
     </LegalSection>
+
+    {adsOn && (
+        <LegalSection title={tAds("ads.policyTitle")} icon={Cookie}>
+            <p>{tAds("ads.p1")}</p>
+            <p>{tAds("ads.p2")}</p>
+            <p>{tAds("ads.p3")}</p>
+            <p>{tAds("ads.p4")}</p>
+        </LegalSection>
+    )}
 
     <LegalSection title="Accounts" icon={UserCog}>
         <p>Creating an account is <Special>entirely optional</Special>. You can browse our sites, use the server browser and read every public page without signing in. An account is only required to <strong>publish</strong> content and <strong>interact</strong> with the community.</p>

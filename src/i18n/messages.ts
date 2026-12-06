@@ -20,6 +20,7 @@ import { shellNav } from './sections/shellNav'
 import { shellSidebar } from '@modcommunity/shared/i18n'
 import { shellFooter } from './sections/shellFooter'
 import { notFound } from './sections/notFound'
+import { ads } from './sections/ads'
 
 /**
  * The landing site's message catalogue. `en` is the reference (complete) shape;
@@ -650,6 +651,8 @@ for (const loc of LOCALES) {
          * to be.
          */
         notFound: notFound[loc],
+        // Advertising label, consent banner and the privacy-policy section.
+        ads: ads[loc],
     }
 }
 

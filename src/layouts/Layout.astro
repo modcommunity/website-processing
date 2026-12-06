@@ -11,6 +11,11 @@ import { ThemeInitScript } from "@modcommunity/shared/theme";
 import { LOCALES, localizeUrl, stripLocale, type LocaleT } from "../i18n/config";
 import { SITE_URL } from "../lib/site";
 import { siteJsonLd } from "../lib/structured";
+import { AdsConfigScriptTag } from "@modcommunity/shared/ads/core";
+import { ConsentBanner } from "@modcommunity/shared/ads";
+import { SITE_ADS, adsForPage } from "../lib/ads";
+import { getT } from "../i18n/t";
+import { localizePath } from "../i18n/config";
 
 import PlausibleAnalytics from "../components/helper/PlausibleAnalytics.astro";
 import UmamiAnalytics from "../components/helper/UmamiAnalytics.astro";
@@ -83,6 +88,10 @@ const alternates = LOCALES.map((l) => ({
 // still saying about features that shipped — the single worst place to
 // undersell them, since it is the copy people read before deciding to click.
 // Kept under 160 characters, which is roughly where a desktop SERP truncates.
+// AdSense: null (renders nothing at all) unless PUBLIC_ADSENSE_CLIENT is a real
+// id AND the shared policy allows this path. See src/lib/ads.ts + docs/ads.md.
+const tAds = getT(locale)
+const ads = adsForPage(SITE_ADS, Astro.url.pathname, tAds("ads.label"))
 const desc = descMeta ?? import.meta.env.PUBLIC_DESCRIPTION ?? "A modding and game development community. Browse and share mods, game dev assets and game servers. The mod workshop and asset library are live now."
 ---
 
@@ -260,6 +269,25 @@ const desc = descMeta ?? import.meta.env.PUBLIC_DESCRIPTION ?? "A modding and ga
 				<CornerLauncher locale={locale} client:idle />
 			</div>
 		</ObserverProvider>
+
+		{ads && (
+			<>
+				<Fragment set:html={AdsConfigScriptTag(ads)} />
+				<script>
+					import { InitAds } from "@modcommunity/shared/ads/core"
+					InitAds()
+				</script>
+				<ConsentBanner
+					client:idle
+					config={ads}
+					text={tAds("ads.banner")}
+					acceptLabel={tAds("ads.accept")}
+					rejectLabel={tAds("ads.reject")}
+					privacyHref={localizePath("/privacy-policy", locale as LocaleT)}
+					privacyLabel={tAds("ads.privacy")}
+				/>
+			</>
+		)}
 	</body>
 </html>
 

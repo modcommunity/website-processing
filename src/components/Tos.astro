@@ -20,6 +20,7 @@ import Special from "./helper/Special.astro"
 import LegalPage from "./legal/LegalPage.astro"
 import LegalSection from "./legal/LegalSection.astro"
 import LegalBlock from "./legal/LegalBlock.astro"
+import AdSlot from "./helper/AdSlot.astro"
 import LegalCallout from "./legal/LegalCallout.astro"
 
 const lastUpdated = "September 10, 2026"
@@ -131,6 +132,8 @@ const governingState: string | null = null
             <p>We <Special>welcome</Special> responsible security research. If you find a vulnerability, report it to us privately and give us reasonable time to fix it before disclosing it. Do not access, modify or exfiltrate data belonging to other members while testing. Researchers who follow this will not face action from us.</p>
         </LegalBlock>
     </LegalSection>
+
+    <AdSlot name="in-article" />
 
     <LegalSection title="The API & Integrations" icon={Plug}>
         <p>We offer two kinds of programmatic access, and both are a <Special>privilege we can withdraw</Special>: an <Special>API key</Special>, which acts on your behalf across the site, and an <Special>integration token</Special>, which is bound to a single item you own, typically so a plugin on your own game server can report its state to us.</p>
@@ -299,6 +302,8 @@ const governingState: string | null = null
             <p>If you send us a feature request, bug report or suggestion, through the feedback board, Discord or anywhere else, you grant us an unrestricted, royalty-free right to <Special>use it without obligation</Special>. We are not agreeing to keep it confidential, to implement it, or to compensate you for it. This applies to the <span class="italic">idea</span> only, and never to code, art or any other work you publish on the platform.</p>
         </LegalBlock>
     </LegalSection>
+
+    <AdSlot name="end-of-content" />
 
     <LegalSection title="Governing Law & Disputes" icon={Landmark}>
         {governingState ? (
